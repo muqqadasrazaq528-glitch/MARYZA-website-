@@ -151,3 +151,128 @@ footer{text-align:center;padding:35px;border-top:1px solid var(--gold);color:#cc
 </div>
   </section>
 
+<footer>
+  <div class="logo">♛ MARYZA</div>
+  <p>BEYOND ORDINARY</p>
+  <p>Premium Digital Creations</p>
+  <p>© 2026 MARYZA. All Rights Reserved.</p>
+</footer>
+
+<script>
+let artworks = JSON.parse(localStorage.getItem("maryzaArt") || "null") || [
+  {title:"Royal Islamic Collection",category:"Islamic Art",price:"",photo:""},
+  {title:"Golden Geometry",category:"Patterns",price:"",photo:""},
+  {title:"Elegant Aesthetic",category:"Aesthetic",price:"",photo:""},
+  {title:"Special Invitation",category:"Invitations",price:"",photo:""},
+  {title:"Creative Poster",category:"Posters",price:"",photo:""}
+];
+
+function save(){
+  localStorage.setItem("maryzaArt",JSON.stringify(artworks));
+}
+
+function render(category="All"){
+  let grid=document.getElementById("galleryGrid");
+  grid.innerHTML="";
+  artworks.forEach(a=>{
+    if(category!=="All" && a.category!==category)return;
+    let card=document.createElement("div");
+    card.className="card";
+    let img=document.createElement("img");
+    img.alt=a.title;
+    img.src=a.photo || "https://placehold.co/400x300/173956/d9b66e?text=MARYZA";
+    let title=document.createElement("h3");
+    title.textContent=a.title;
+    let info=document.createElement("p");
+    info.textContent=a.category+(a.price?" · "+a.price:"");
+    card.append(img,title,info);
+    grid.append(card);
+  });
+}
+
+function filterArt(category){
+  render(category);
+}
+
+function login(){
+  if(document.getElementById("password").value==="MARYZA2026"){
+    document.getElementById("login").classList.add("hidden");
+    document.getElementById("panel").classList.remove("hidden");
+    manage();
+  }else{
+    alert("Incorrect password");
+  }
+}
+
+function logout(){
+  document.getElementById("panel").classList.add("hidden");
+  document.getElementById("login").classList.remove("hidden");
+}
+
+function manage(){
+  let area=document.getElementById("manage");
+  area.innerHTML="";
+  artworks.forEach((a,i)=>{
+    let row=document.createElement("p");
+    row.textContent=a.title+" — "+a.category+" ";
+    let del=document.createElement("button");
+    del.textContent="DELETE";
+    del.onclick=()=>{
+      artworks.splice(i,1);
+      save();
+      render();
+      manage();
+    };
+    row.append(del);
+    area.append(row);
+  });
+}
+
+document.getElementById("artForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  let file=document.getElementById("artPhoto").files[0];
+  if(!file)return;
+  if(file.size>1000000){
+    alert("Choose an image under 1 MB.");
+    return;
+  }
+  let reader=new FileReader();
+  reader.onload=()=>{
+    artworks.push({
+      title:document.getElementById("artTitle").value,
+      category:document.getElementById("artCategory").value,
+      price:document.getElementById("artPrice").value,
+      photo:reader.result
+    });
+    save();
+    render();
+    manage();
+    document.getElementById("artForm").reset();
+    alert("Artwork added!");
+  };
+  reader.readAsDataURL(file);
+});
+
+document.getElementById("orderForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  let data=new FormData(this);
+  let message="MARYZA CUSTOM REQUEST\n"+
+    "Name: "+data.get("customer")+"\n"+
+    "Email: "+data.get("email")+"\n"+
+    "Category: "+data.get("category")+"\n"+
+    "Colours: "+data.get("colour")+"\n"+
+    "Idea: "+data.get("idea");
+  let file=new Blob([message],{type:"text/plain"});
+  let link=document.createElement("a");
+  link.href=URL.createObjectURL(file);
+  link.download="MARYZA-Request.txt";
+  link.click();
+  URL.revokeObjectURL(link.href);
+  alert("Request details downloaded.");
+});
+
+render();
+</script>
+</body>
+</html>
+
