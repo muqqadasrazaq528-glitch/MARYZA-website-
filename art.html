@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MARYZA | Digital Art Collection</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#07152e;color:white;font-family:Georgia,serif}
+header{padding:20px;text-align:center;border-bottom:1px solid #d8b66b}
+.logo{font-size:30px;letter-spacing:5px;color:#dfbd75}
+nav{margin-top:15px}
+nav a{color:white;text-decoration:none;margin:8px;font-size:13px}
+.hero{text-align:center;padding:65px 15px;background:linear-gradient(135deg,#18395e,#07152e)}
+.hero h1{color:#dfbd75;font-size:34px;margin-bottom:15px}
+.hero p{line-height:1.8;color:#ddd}
+section{padding:45px 6%;text-align:center}
+h2{color:#dfbd75;margin-bottom:15px;font-size:28px}
+.intro{color:#ccc;line-height:1.8;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;max-width:900px;margin:auto}
+.card{background:#122846;border:1px solid #a98a50;border-radius:13px;overflow:hidden}
+.photo-slot{height:155px;background:linear-gradient(135deg,#294a70,#80643e);display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px;font-size:14px}
+.card h3{color:#dfbd75;padding:15px 5px 8px}
+.card p{font:13px/1.6 Arial,sans-serif;color:#ddd;padding:0 10px 18px}
+.custom{background:#102440}
+.custom p{color:#ddd;line-height:1.8;margin-bottom:20px}
+form{max-width:500px;margin:auto;text-align:left}
+label{display:block;color:#dfbd75;margin:14px 0 7px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #a98a50;border-radius:7px;background:#07152e;color:white;font-size:15px}
+button{margin-top:20px;padding:13px 25px;border:0;border-radius:25px;background:#dfbd75;color:#07152e;font-weight:bold;font-size:15px}
+footer{text-align:center;padding:25px;border-top:1px solid #a98a50;color:#ddd;font-size:13px}
+@media(max-width:400px){.photo-slot{height:125px}.grid{gap:9px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">MARYZA</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="#collections">Collections</a>
+<a href="#custom">Customise</a>
+</nav>
+</header>
+
+<div class="hero">
+<h1>Digital Art Collection</h1>
+<p>Discover beautiful designs.<br>
+Choose your favourite or request a personalised creation.</p>
+</div>
+
+<section id="collections">
+<h2>Our Collections</h2>
+<p class="intro">Explore our creative digital artwork.</p>
+
+<div class="grid">
+
+<div class="card">
+<div class="photo-slot">Add Islamic Art Photo 1</div>
+<h3>Islamic Calligraphy</h3>
+<p>Elegant Islamic digital creations.</p>
+</div>
+
+<div class="card">
+<div class="photo-slot">Add Islamic Art Photo 2</div>
+<h3>Islamic Patterns</h3>
+<p>Beautiful geometric designs.</p>
+</div>
+
+<div class="card">
+<div class="photo-slot">Add Aesthetic Photo</div>
+<h3>Aesthetic Designs</h3>
+<p>Minimal and stylish artwork.</p>
+</div>
+
+<div class="card">
+<div class="photo-slot">Add Invitation Photo</div>
+<h3>Digital Invitations</h3>
+<p>Personalised invitations for special occasions.</p>
+</div>
+
+<div class="card">
+<div class="photo-slot">Add Poster Photo</div>
+<h3>Custom Posters</h3>
+<p>Creative posters made to your taste.</p>
+</div>
+
+<div class="card">
+<div class="photo-slot">Add Your Best Artwork</div>
+<h3>Special Creations</h3>
+<p>Unique designs made with creativity.</p>
+</div>
+
+</div>
+</section>
+
+<section class="custom" id="custom">
+<h2>Customise Your Design</h2>
+<p>Have your own idea? Tell us what you would like to create.</p>
+
+<form onsubmit="event.preventDefault();alert('Thank you! Your design request form is ready. Contact submission will be connected soon.');">
+<label>Your Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Choose a Category</label>
+<select required>
+<option value="">Select category</option>
+<option>Islamic Art</option>
+<option>Aesthetic Designs</option>
+<option>Digital Invitations</option>
+<option>Custom Posters</option>
+<option>Other</option>
+</select>
+
+<label>Preferred Colours</label>
+<input type="text" placeholder="Example: Navy and Gold">
+
+<label>Describe Your Design</label>
+<textarea rows="4" placeholder="Tell us your design idea..." required></textarea>
+
+<button type="submit">Submit Design Request</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 MARYZA — BEYOND ORDINARY</p>
+</footer>
+
+</body>
+  </html>
+  
