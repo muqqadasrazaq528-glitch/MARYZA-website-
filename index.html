@@ -1,1 +1,87 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MARYZA | Beyond Ordinary</title>
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:#071629;color:#fff;font-family:Georgia,serif}
+:root{--gold:#d9b66e;--navy:#071629;--panel:#102b49}
+header{padding:18px 5%;background:#051224;border-bottom:1px solid var(--gold);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:27px;letter-spacing:4px;color:var(--gold)}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font:12px Arial}
+nav a:hover{color:var(--gold)}
+.hero{text-align:center;padding:90px 15px;background:radial-gradient(circle,#284a6d,#071629 72%)}
+.hero h1{font-size:clamp(48px,10vw,88px);letter-spacing:10px;margin:18px 0}
+.hero h1 span{color:var(--gold)}
+.hero h2{color:var(--gold);letter-spacing:5px}
+.hero p{color:#d9e0e8;line-height:1.8}
+.btn{display:inline-block;padding:13px 24px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;background:transparent;cursor:pointer}
+.btn:hover{background:var(--gold);color:#071629}
+section{padding:65px 6%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{color:var(--gold);font-size:34px}
+.heading p{color:#cbd4df}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px}
+.card{background:var(--panel);border:1px solid #a28752;overflow:hidden}
+.card img{width:100%;height:240px;object-fit:cover;background:#173956}
+.card h3{color:var(--gold);padding:0 14px}
+.card p{padding:0 14px;color:#d5dce5;font:13px Arial}
+.card button{margin:10px 14px 18px}
+.filters{text-align:center;margin-bottom:25px}
+.filters button{margin:4px}
+button{padding:12px 18px;background:var(--gold);border:0;color:#071629;cursor:pointer;font-weight:bold}
+input,select,textarea{width:100%;padding:14px;background:#102b49;color:white;border:1px solid #a28752}
+form{display:grid;gap:14px;max-width:600px;margin:auto}
+.about{text-align:center;background:#0c2440}
+.about p{max-width:700px;margin:auto;line-height:1.9;color:#d7dce5}
+.admin{max-width:700px;margin:auto;padding:25px;background:#102b49;border:1px solid var(--gold)}
+.hidden{display:none!important}
+.note{text-align:center;color:#aaa;font:12px Arial;line-height:1.7}
+footer{text-align:center;padding:35px;border-top:1px solid var(--gold);color:#ccc}
+@media(max-width:600px){header{justify-content:center;gap:15px}nav{justify-content:center}.hero{padding:60px 12px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">♛ MARYZA</div>
+<nav>
+<a href="#home">HOME</a>
+<a href="#gallery">COLLECTION</a>
+<a href="#about">ABOUT</a>
+<a href="#custom">CUSTOM ORDER</a>
+<a href="#admin">ADMIN</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<p style="color:#e6c77e">✦ THE PREMIUM DIGITAL ART BRAND ✦</p>
+<h1>MARY<span>ZA</span></h1>
+<h2>BEYOND ORDINARY</h2>
+<p>Luxury Islamic Art · Digital Designs · Custom Creations</p>
+<a href="#gallery" class="btn">EXPLORE COLLECTION</a>
+</section>
+
+<section id="gallery">
+<div class="heading">
+<p class="gold">THE SIGNATURE COLLECTION</p>
+<h2>Our Artwork Gallery</h2>
+<p>Beautiful digital creations by MARYZA.</p>
+</div>
+<div class="filters">
+<button onclick="filterArt('All')">All</button>
+<button onclick="filterArt('Islamic Art')">Islamic Art</button>
+<button onclick="filterArt('Patterns')">Patterns</button>
+<button onclick="filterArt('Aesthetic')">Aesthetic</button>
+<button onclick="filterArt('Invitations')">Invitations</button>
+<button onclick="filterArt('Posters')">Posters</button>
+</div>
+<div class="grid" id="galleryGrid"></div>
+</section>
+</body>
+</html>
+
