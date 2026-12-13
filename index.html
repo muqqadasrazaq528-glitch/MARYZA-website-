@@ -167,6 +167,32 @@ let artworks = JSON.parse(localStorage.getItem("maryzaArt") || "null") || [
   {title:"Creative Poster",category:"Posters",price:"",photo:""}
 ];
 
+const newIslamicArt = [
+  ["Islamic Art 01", "IMG-20261213-WA4453.jpg"],
+  ["Islamic Art 02", "IMG-20261213-WA3917.jpg"],
+  ["Islamic Art 03", "IMG-20261213-WA3429.jpg"],
+  ["Islamic Art 04", "IMG-20261213-WA2277.jpg"],
+  ["Islamic Art 05", "IMG-20261213-WA0785.jpg"],
+  ["Islamic Art 06", "IMG_20261213_115255.jpg"],
+  ["Islamic Art 07", "IMG_20261213_115306.jpg"],
+  ["Islamic Art 08", "IMG_20261213_115245.jpg"],
+  ["Islamic Art 09", "IMG-20261213-WA7781.jpg"],
+  ["Islamic Art 10", "IMG-20261213-WA6589.jpg"]
+];
+
+newIslamicArt.forEach(([title, photo]) => {
+  if (!artworks.some(item => item.photo === photo)) {
+    artworks.push({
+      title,
+      category: "Artwork",
+      price: "",
+      photo
+    });
+  }
+});
+
+localStorage.setItem("maryzaArt", JSON.stringify(artworks));
+  no
 function save(){
   localStorage.setItem("maryzaArt",JSON.stringify(artworks));
 }
