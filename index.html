@@ -2,71 +2,149 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MARYZA | Official Website</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-    body {
-      background: #07172e;
-      color: white;
-      font-family: Arial, sans-serif;
-      text-align: center;
-    }
-    header {
-      padding: 25px;
-      border-bottom: 1px solid #ffffff33;
-    }
-    h1 {
-      color: #dceaff;
-      letter-spacing: 8px;
-      font-size: 38px;
-    }
-    .hero {
-      padding: 100px 20px;
-    }
-    .hero h2 {
-      font-size: 42px;
-      margin-bottom: 20px;
-    }
-    .hero p {
-      color: #c4d5ed;
-      font-size: 17px;
-      line-height: 1.7;
-    }
-    button {
-      margin-top: 30px;
-      padding: 14px 30px;
-      background: white;
-      color: #07172e;
-      border: none;
-      border-radius: 30px;
-      font-weight: bold;
-    }
-    footer {
-      padding: 25px;
-      color: #9eb4d2;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MARYZA | Official Brand</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:Arial,sans-serif;
+  background:#f8f9fc;
+  color:#101d35;
+}
+header{
+  background:#07172e;
+  color:white;
+  padding:22px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+}
+.logo{font-size:29px;letter-spacing:6px;font-weight:bold}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:13px}
+.hero{
+  min-height:490px;
+  background:linear-gradient(135deg,#07172e,#193c68,#07172e);
+  color:white;text-align:center;
+  display:flex;flex-direction:column;
+  justify-content:center;align-items:center;
+  padding:60px 20px;
+}
+.hero small{letter-spacing:5px;color:#c6d8f1}
+.hero h1{font-size:55px;letter-spacing:9px;margin:25px 0}
+.hero p{font-size:17px;color:#dce7f7;line-height:1.8}
+.btn{
+  display:inline-block;
+  background:white;color:#07172e;
+  padding:15px 32px;border-radius:30px;
+  text-decoration:none;font-weight:bold;
+  margin-top:30px;
+}
+section{padding:75px 8%;text-align:center}
+h2{font-size:30px;margin-bottom:15px;color:#102b50}
+.subtitle{color:#68758a;margin-bottom:35px;line-height:1.7}
+.categories{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+  gap:20px;
+}
+.category{
+  background:white;padding:35px 18px;
+  border-radius:15px;
+  box-shadow:0 5px 22px #102b5010;
+  border:1px solid #e8edf5;
+}
+.category span{font-size:35px}
+.category h3{margin:17px 0 10px}
+.category p{color:#718096;font-size:14px;line-height:1.6}
+.about{background:#edf2f9}
+.about p{max-width:650px;margin:auto;line-height:1.9;color:#56647a}
+.contact{background:#102b50;color:white}
+.contact h2{color:white}
+.contact p{color:#dce7f7;line-height:1.8}
+footer{
+  background:#07172e;color:#b9c9df;
+  padding:25px;text-align:center;font-size:13px;
+}
+@media(max-width:600px){
+  header{justify-content:center;gap:18px}
+  nav{justify-content:center;gap:15px}
+  .hero h1{font-size:38px;letter-spacing:5px}
+  section{padding:55px 6%}
+}
+</style>
 </head>
 <body>
-  <header>
-    <h1>MARYZA</h1>
-  </header>
 
-  <section class="hero">
-    <h2>Welcome to MARYZA</h2>
-    <p>Elegance. Creativity. Excellence.</p>
-    <p>Discover something beautiful.</p>
-    <button>Explore More</button>
-  </section>
+<header>
+  <div class="logo">MARYZA</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#categories">Explore</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-  <footer>
-    © 2026 MARYZA. All Rights Reserved.
-  </footer>
+<div class="hero" id="home">
+  <small>WELCOME TO OUR WORLD</small>
+  <h1>MARYZA</h1>
+  <p>Elegance. Creativity. Excellence.</p>
+  <p>A world of beauty, style and inspiration.</p>
+  <a href="#categories" class="btn">Explore MARYZA</a>
+</div>
+
+<section id="categories">
+  <h2>Discover MARYZA</h2>
+  <p class="subtitle">Explore our world of style, creativity and inspiration.</p>
+  <div class="categories">
+    <div class="category">
+      <span>👗</span>
+      <h3>Fashion</h3>
+      <p>Style, elegance and timeless fashion inspiration.</p>
+    </div>
+    <div class="category">
+      <span>✨</span>
+      <h3>Beauty</h3>
+      <p>Beauty, self-care and everyday inspiration.</p>
+    </div>
+    <div class="category">
+      <span>🎨</span>
+      <h3>Creativity</h3>
+      <p>Art, design and creative expression.</p>
+    </div>
+    <div class="category">
+      <span>🌸</span>
+      <h3>Lifestyle</h3>
+      <p>Ideas and inspiration for a beautiful life.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>About MARYZA</h2>
+  <p>
+    MARYZA is a modern premium brand built around
+    elegance, creativity and inspiration.
+    Our vision is to bring beauty, style and fresh
+    ideas together in one place.
+    Welcome to the world of MARYZA.
+  </p>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Connect With MARYZA</h2>
+  <p>Thank you for being part of our journey.</p>
+  <p>Stay inspired. Stay elegant.</p>
+</section>
+
+<footer>
+  © 2026 MARYZA. All Rights Reserved.
+</footer>
+
 </body>
 </html>
+
