@@ -85,3 +85,69 @@ footer{text-align:center;padding:35px;border-top:1px solid var(--gold);color:#cc
 </body>
 </html>
 
+<section class="about" id="about">
+<div class="heading">
+<h2>About MARYZA</h2>
+<p>Our Story · Our Creativity · Our Identity</p>
+</div>
+<p>MARYZA is a premium digital creative brand bringing together Islamic calligraphy, elegant patterns, aesthetic designs and personalised digital creations. Our vision is to create beauty beyond ordinary.</p>
+</section>
+
+<section id="custom">
+<div class="heading">
+<h2>Custom Design Request</h2>
+<p>Your idea deserves a beautiful design.</p>
+</div>
+<form id="orderForm">
+<input name="customer" placeholder="Your Name" required>
+<input name="email" type="email" placeholder="Your Email (optional)">
+<select name="category">
+<option>Islamic Art</option>
+<option>Islamic Patterns</option>
+<option>Aesthetic Design</option>
+<option>Digital Invitation</option>
+<option>Custom Poster</option>
+<option>Other</option>
+</select>
+<input name="colour" placeholder="Preferred Colours">
+<textarea name="idea" rows="4" placeholder="Describe your design idea..." required></textarea>
+<button type="submit">PREPARE MY REQUEST</button>
+</form>
+<p class="note">Order submission and payment will be connected later.</p>
+</section>
+
+<section id="admin">
+<div class="heading">
+<h2>MARYZA Studio</h2>
+<p>Artwork Management Panel</p>
+</div>
+<div class="admin">
+<div id="login">
+<h3 style="color:#d9b66e">Admin Login</h3>
+<input id="password" type="password" placeholder="Enter Admin Password">
+<button onclick="login()">OPEN ADMIN PANEL</button>
+<p class="note">Demo password: MARYZA2026</p>
+</div>
+<div id="panel" class="hidden">
+<h3 style="color:#d9b66e">Add New Artwork</h3>
+<form id="artForm">
+<input id="artTitle" placeholder="Artwork Title" required>
+<select id="artCategory">
+<option>Islamic Art</option>
+<option>Patterns</option>
+<option>Aesthetic</option>
+<option>Invitations</option>
+<option>Posters</option>
+</select>
+<input id="artPrice" placeholder="Artwork Price (optional)">
+<label>Select Artwork Photo</label>
+<input id="artPhoto" type="file" accept="image/*" required>
+<button type="submit">ADD ARTWORK</button>
+</form>
+<h3 style="color:#d9b66e">Manage Artwork</h3>
+<div id="manage"></div>
+<button onclick="logout()">LOG OUT</button>
+</div>
+</div>
+  </section>
+
